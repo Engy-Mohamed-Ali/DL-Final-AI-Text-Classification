@@ -221,3 +221,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+data/train.csv
+data/val.csv
+data/test.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

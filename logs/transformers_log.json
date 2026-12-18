@@ -1,0 +1,510 @@
+[
+  {
+    "run_key": "bert_R1_raw_ft_lr2e5_do01",
+    "model_short": "bert",
+    "model_name": "bert-base-uncased",
+    "run_id": "R1_raw_ft_lr2e5_do01",
+    "input_variant": "raw",
+    "encoder_mode": "finetune_last2",
+    "head_type": "required",
+    "lr": 2e-05,
+    "dropout": 0.1,
+    "batch_size": 32,
+    "epochs": 3,
+    "max_length": 384,
+    "total_params": 110048513,
+    "trainable_params": 14742017,
+    "train_losses": [
+      0.12612,
+      0.02234,
+      0.01353
+    ],
+    "val_losses": [
+      0.08353,
+      0.06676,
+      0.09906
+    ],
+    "train_accs": [
+      0.95369,
+      0.99292,
+      0.99607
+    ],
+    "val_accs": [
+      0.97379,
+      0.98029,
+      0.97631
+    ],
+    "best_val_acc": 0.98029,
+    "best_val_loss": 0.06676,
+    "best_epoch": 2,
+    "train_time_sec": 439.34,
+    "best_ckpt_path": "/content/drive/MyDrive/DL_Project/checkpoints/bert_R1_raw_ft_lr2e5_do01/best.pt"
+  },
+  {
+    "run_key": "bert_R2_raw_ft_lr5e5_do01",
+    "model_short": "bert",
+    "model_name": "bert-base-uncased",
+    "run_id": "R2_raw_ft_lr5e5_do01",
+    "input_variant": "raw",
+    "encoder_mode": "finetune_last2",
+    "head_type": "required",
+    "lr": 5e-05,
+    "dropout": 0.1,
+    "batch_size": 32,
+    "epochs": 3,
+    "max_length": 384,
+    "total_params": 110048513,
+    "trainable_params": 14742017,
+    "train_losses": [
+      0.08226,
+      0.01801,
+      0.01039
+    ],
+    "val_losses": [
+      0.06548,
+      0.05923,
+      0.08087
+    ],
+    "train_accs": [
+      0.97076,
+      0.99448,
+      0.99637
+    ],
+    "val_accs": [
+      0.98239,
+      0.97987,
+      0.97904
+    ],
+    "best_val_acc": 0.98239,
+    "best_val_loss": 0.06548,
+    "best_epoch": 1,
+    "train_time_sec": 442.21,
+    "best_ckpt_path": "/content/drive/MyDrive/DL_Project/checkpoints/bert_R2_raw_ft_lr5e5_do01/best.pt"
+  },
+  {
+    "run_key": "bert_R3_raw_ft_bestlr_do03",
+    "model_short": "bert",
+    "model_name": "bert-base-uncased",
+    "run_id": "R3_raw_ft_bestlr_do03",
+    "input_variant": "raw",
+    "encoder_mode": "finetune_last2",
+    "head_type": "required",
+    "lr": 5e-05,
+    "dropout": 0.3,
+    "batch_size": 32,
+    "epochs": 3,
+    "max_length": 384,
+    "total_params": 110048513,
+    "trainable_params": 14742017,
+    "train_losses": [
+      0.12897,
+      0.03726,
+      0.02863
+    ],
+    "val_losses": [
+      2.34553,
+      2.10848,
+      1.89095
+    ],
+    "train_accs": [
+      0.94798,
+      0.98784,
+      0.99033
+    ],
+    "val_accs": [
+      0.68008,
+      0.70943,
+      0.75681
+    ],
+    "best_val_acc": 0.75681,
+    "best_val_loss": 1.89095,
+    "best_epoch": 3,
+    "train_time_sec": 444.48,
+    "best_ckpt_path": "/content/drive/MyDrive/DL_Project/checkpoints/bert_R3_raw_ft_bestlr_do03/best.pt"
+  },
+  {
+    "run_key": "bert_R4_raw_frozen_lr1e3_do01",
+    "model_short": "bert",
+    "model_name": "bert-base-uncased",
+    "run_id": "R4_raw_frozen_lr1e3_do01",
+    "input_variant": "raw",
+    "encoder_mode": "frozen",
+    "head_type": "required",
+    "lr": 0.001,
+    "dropout": 0.1,
+    "batch_size": 32,
+    "epochs": 5,
+    "max_length": 384,
+    "total_params": 110048513,
+    "trainable_params": 566273,
+    "train_losses": [
+      0.1175,
+      0.07627,
+      0.06376,
+      0.06186,
+      0.05584
+    ],
+    "val_losses": [
+      0.3386,
+      0.24599,
+      0.14218,
+      0.33291,
+      0.17987
+    ],
+    "train_accs": [
+      0.95567,
+      0.97203,
+      0.9771,
+      0.97728,
+      0.97998
+    ],
+    "val_accs": [
+      0.89895,
+      0.91237,
+      0.94403,
+      0.89161,
+      0.94423
+    ],
+    "best_val_acc": 0.94423,
+    "best_val_loss": 0.17987,
+    "best_epoch": 5,
+    "train_time_sec": 569.1,
+    "best_ckpt_path": "/content/drive/MyDrive/DL_Project/checkpoints/bert_R4_raw_frozen_lr1e3_do01/best.pt"
+  },
+  {
+    "run_key": "bert_R5_raw_ft_althead",
+    "model_short": "bert",
+    "model_name": "bert-base-uncased",
+    "run_id": "R5_raw_ft_althead",
+    "input_variant": "raw",
+    "encoder_mode": "finetune_last2",
+    "head_type": "alternative",
+    "lr": 5e-05,
+    "dropout": 0.1,
+    "batch_size": 32,
+    "epochs": 3,
+    "max_length": 384,
+    "total_params": 109580801,
+    "trainable_params": 14274305,
+    "train_losses": [
+      0.05783,
+      0.01515,
+      0.00939
+    ],
+    "val_losses": [
+      0.1086,
+      0.03151,
+      0.06511
+    ],
+    "train_accs": [
+      0.98109,
+      0.99481,
+      0.99703
+    ],
+    "val_accs": [
+      0.96625,
+      0.98868,
+      0.98386
+    ],
+    "best_val_acc": 0.98868,
+    "best_val_loss": 0.03151,
+    "best_epoch": 2,
+    "train_time_sec": 441.98,
+    "best_ckpt_path": "/content/drive/MyDrive/DL_Project/checkpoints/bert_R5_raw_ft_althead/best.pt"
+  },
+  {
+    "run_key": "bert_R6_prep_ft_best",
+    "model_short": "bert",
+    "model_name": "bert-base-uncased",
+    "run_id": "R6_prep_ft_best",
+    "input_variant": "preprocessed",
+    "encoder_mode": "finetune_last2",
+    "head_type": "required",
+    "lr": 5e-05,
+    "dropout": 0.1,
+    "batch_size": 32,
+    "epochs": 3,
+    "max_length": 384,
+    "total_params": 110048513,
+    "trainable_params": 14742017,
+    "train_losses": [
+      0.17547,
+      0.07798,
+      0.05103
+    ],
+    "val_losses": [
+      0.11282,
+      0.13937,
+      0.11192
+    ],
+    "train_accs": [
+      0.92994,
+      0.97119,
+      0.98118
+    ],
+    "val_accs": [
+      0.95618,
+      0.95094,
+      0.96373
+    ],
+    "best_val_acc": 0.96373,
+    "best_val_loss": 0.11192,
+    "best_epoch": 3,
+    "train_time_sec": 441.09,
+    "best_ckpt_path": "/content/drive/MyDrive/DL_Project/checkpoints/bert_R6_prep_ft_best/best.pt"
+  },
+  {
+    "run_key": "roberta_R1_raw_ft_lr2e5_do01",
+    "model_short": "roberta",
+    "model_name": "roberta-base",
+    "run_id": "R1_raw_ft_lr2e5_do01",
+    "input_variant": "raw",
+    "encoder_mode": "finetune_last2",
+    "head_type": "required",
+    "lr": 2e-05,
+    "dropout": 0.1,
+    "batch_size": 32,
+    "epochs": 3,
+    "max_length": 384,
+    "total_params": 125211905,
+    "trainable_params": 14742017,
+    "train_losses": [
+      0.09134,
+      0.00698,
+      0.00565
+    ],
+    "val_losses": [
+      0.00784,
+      0.00983,
+      0.01201
+    ],
+    "train_accs": [
+      0.97004,
+      0.99778,
+      0.99814
+    ],
+    "val_accs": [
+      0.99727,
+      0.99686,
+      0.99748
+    ],
+    "best_val_acc": 0.99748,
+    "best_val_loss": 0.01201,
+    "best_epoch": 3,
+    "train_time_sec": 454.78,
+    "best_ckpt_path": "/content/drive/MyDrive/DL_Project/checkpoints/roberta_R1_raw_ft_lr2e5_do01/best.pt"
+  },
+  {
+    "run_key": "roberta_R2_raw_ft_lr5e5_do01",
+    "model_short": "roberta",
+    "model_name": "roberta-base",
+    "run_id": "R2_raw_ft_lr5e5_do01",
+    "input_variant": "raw",
+    "encoder_mode": "finetune_last2",
+    "head_type": "required",
+    "lr": 5e-05,
+    "dropout": 0.1,
+    "batch_size": 32,
+    "epochs": 3,
+    "max_length": 384,
+    "total_params": 125211905,
+    "trainable_params": 14742017,
+    "train_losses": [
+      0.05284,
+      0.00636,
+      0.00534
+    ],
+    "val_losses": [
+      0.00663,
+      0.01232,
+      0.02782
+    ],
+    "train_accs": [
+      0.98262,
+      0.99805,
+      0.99856
+    ],
+    "val_accs": [
+      0.99811,
+      0.99644,
+      0.99413
+    ],
+    "best_val_acc": 0.99811,
+    "best_val_loss": 0.00663,
+    "best_epoch": 1,
+    "train_time_sec": 443.55,
+    "best_ckpt_path": "/content/drive/MyDrive/DL_Project/checkpoints/roberta_R2_raw_ft_lr5e5_do01/best.pt"
+  },
+  {
+    "run_key": "roberta_R3_raw_ft_bestlr_do03",
+    "model_short": "roberta",
+    "model_name": "roberta-base",
+    "run_id": "R3_raw_ft_bestlr_do03",
+    "input_variant": "raw",
+    "encoder_mode": "finetune_last2",
+    "head_type": "required",
+    "lr": 5e-05,
+    "dropout": 0.3,
+    "batch_size": 32,
+    "epochs": 3,
+    "max_length": 384,
+    "total_params": 125211905,
+    "trainable_params": 14742017,
+    "train_losses": [
+      0.10029,
+      0.02062,
+      0.01778
+    ],
+    "val_losses": [
+      0.57551,
+      0.54405,
+      0.78242
+    ],
+    "train_accs": [
+      0.96008,
+      0.9934,
+      0.99445
+    ],
+    "val_accs": [
+      0.92034,
+      0.93501,
+      0.88302
+    ],
+    "best_val_acc": 0.93501,
+    "best_val_loss": 0.54405,
+    "best_epoch": 2,
+    "train_time_sec": 445.77,
+    "best_ckpt_path": "/content/drive/MyDrive/DL_Project/checkpoints/roberta_R3_raw_ft_bestlr_do03/best.pt"
+  },
+  {
+    "run_key": "roberta_R4_raw_frozen_lr1e3_do01",
+    "model_short": "roberta",
+    "model_name": "roberta-base",
+    "run_id": "R4_raw_frozen_lr1e3_do01",
+    "input_variant": "raw",
+    "encoder_mode": "frozen",
+    "head_type": "required",
+    "lr": 0.001,
+    "dropout": 0.1,
+    "batch_size": 32,
+    "epochs": 5,
+    "max_length": 384,
+    "total_params": 125211905,
+    "trainable_params": 566273,
+    "train_losses": [
+      0.09691,
+      0.05431,
+      0.04409,
+      0.04115,
+      0.03986
+    ],
+    "val_losses": [
+      0.03127,
+      0.04986,
+      0.02512,
+      0.04966,
+      0.1336
+    ],
+    "train_accs": [
+      0.96527,
+      0.97974,
+      0.98397,
+      0.98436,
+      0.98547
+    ],
+    "val_accs": [
+      0.9891,
+      0.97568,
+      0.99161,
+      0.97841,
+      0.9543
+    ],
+    "best_val_acc": 0.99161,
+    "best_val_loss": 0.02512,
+    "best_epoch": 3,
+    "train_time_sec": 578.7,
+    "best_ckpt_path": "/content/drive/MyDrive/DL_Project/checkpoints/roberta_R4_raw_frozen_lr1e3_do01/best.pt"
+  },
+  {
+    "run_key": "roberta_R5_raw_ft_althead",
+    "model_short": "roberta",
+    "model_name": "roberta-base",
+    "run_id": "R5_raw_ft_althead",
+    "input_variant": "raw",
+    "encoder_mode": "finetune_last2",
+    "head_type": "alternative",
+    "lr": 5e-05,
+    "dropout": 0.1,
+    "batch_size": 32,
+    "epochs": 3,
+    "max_length": 384,
+    "total_params": 124744193,
+    "trainable_params": 14274305,
+    "train_losses": [
+      0.03312,
+      0.00668,
+      0.00329
+    ],
+    "val_losses": [
+      0.01943,
+      0.0134,
+      0.13097
+    ],
+    "train_accs": [
+      0.98811,
+      0.99748,
+      0.99889
+    ],
+    "val_accs": [
+      0.99287,
+      0.99644,
+      0.97673
+    ],
+    "best_val_acc": 0.99644,
+    "best_val_loss": 0.0134,
+    "best_epoch": 2,
+    "train_time_sec": 443.28,
+    "best_ckpt_path": "/content/drive/MyDrive/DL_Project/checkpoints/roberta_R5_raw_ft_althead/best.pt"
+  },
+  {
+    "run_key": "roberta_R6_prep_ft_best",
+    "model_short": "roberta",
+    "model_name": "roberta-base",
+    "run_id": "R6_prep_ft_best",
+    "input_variant": "preprocessed",
+    "encoder_mode": "finetune_last2",
+    "head_type": "required",
+    "lr": 5e-05,
+    "dropout": 0.1,
+    "batch_size": 32,
+    "epochs": 3,
+    "max_length": 384,
+    "total_params": 125211905,
+    "trainable_params": 14742017,
+    "train_losses": [
+      0.15303,
+      0.06375,
+      0.0448
+    ],
+    "val_losses": [
+      0.10029,
+      0.04975,
+      0.05447
+    ],
+    "train_accs": [
+      0.93997,
+      0.97773,
+      0.98433
+    ],
+    "val_accs": [
+      0.96205,
+      0.98239,
+      0.98134
+    ],
+    "best_val_acc": 0.98239,
+    "best_val_loss": 0.04975,
+    "best_epoch": 2,
+    "train_time_sec": 441.99,
+    "best_ckpt_path": "/content/drive/MyDrive/DL_Project/checkpoints/roberta_R6_prep_ft_best/best.pt"
+  }
+]

@@ -1,0 +1,5 @@
+model,input_variant,run_key,threshold,accuracy,precision,recall,specificity,f1_score,inference_time_sec,ms_per_sample,tn,fp,fn,tp
+BERT,raw,bert_R5_raw_ft_althead,0.5,0.98984,0.98204,0.99793,0.98175,0.98992,309.99,32.1433,4734,88,10,4812
+BERT,preprocessed,bert_R6_prep_ft_best,0.5,0.96195,0.93668,0.99088,0.93302,0.96302,310.015,32.1459,4499,323,44,4778
+ROBERTA,raw,roberta_R2_raw_ft_lr5e5_do01,0.5,0.99824,0.99958,0.99689,0.99959,0.99823,302.101,31.3253,4820,2,15,4807
+ROBERTA,preprocessed,roberta_R6_prep_ft_best,0.5,0.97625,0.96992,0.98299,0.96951,0.97641,296.941,30.7903,4675,147,82,4740
